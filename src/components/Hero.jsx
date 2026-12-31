@@ -13,7 +13,7 @@ export default function Hero() {
       className="relative isolate flex min-h-[86vh] items-end overflow-hidden border-b border-white/[0.08]"
     >
       <img
-        src="/images/hero-billar.jpg"
+        src="images/hero-billar.jpg"
         alt="Mesa de billar profesional en madera nogal con paño verde fabricada por Mesas Bola Blanca en Puebla"
         className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
       />

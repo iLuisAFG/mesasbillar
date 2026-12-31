@@ -30,7 +30,7 @@ export default function DiningSpotlight() {
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="overflow-hidden rounded-2xl border border-white/[0.08] bg-[#121417] lg:col-span-7">
             <img
-              src="/images/billar-comedor.jpg"
+              src="images/billar-comedor.jpg"
               alt="Mesa de billar convertible en comedor con tapa de madera y sillas"
               loading="lazy"
               className="aspect-[16/10] h-full w-full object-cover"
