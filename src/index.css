@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-canvas: #0b0c0e;
+  --color-surface: #121417;
+  --color-surface-elevated: #181b20;
+  --color-chalk: #f4f3ef;
+  --color-muted: #9da3ac;
+  --color-felt: #1f9d63;
+  --color-felt-hover: #26b472;
+  --color-brass: #c89b5b;
+}
+
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: #0b0c0e;
+  color: #f4f3ef;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hover gating: only apply hover lift on true pointer devices */
+@media (hover: hover) and (pointer: fine) {
+  .interactive-card {
+    transition: transform 240ms var(--ease-out), border-color 200ms ease;
+  }
+  .interactive-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.18);
+  }
+  .interactive-img {
+    transition: transform 420ms var(--ease-out);
+  }
+  .interactive-card:hover .interactive-img {
+    transform: scale(1.03);
+  }
+}
+
+.btn-press {
+  transition: transform 160ms var(--ease-out), background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+.btn-press:active {
+  transform: scale(0.98);
+}
